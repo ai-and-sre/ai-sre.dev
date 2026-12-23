@@ -1,0 +1,24 @@
+# ai-sre.dev
+
+> Fractional AI Platform Architecture, Virtual SRE (vSRE), and CISSP Security Governance — operated by Matthew Evans (`@ai-and-sre`) as a service of **secunit, llc** (`https://secunit.io`).
+
+## Principal & Credentials
+- **Principal:** Matthew Evans (Matt) — Charlotte, NC Metro (100% Remote / Fractional)
+- **Certifications:** CISSP (active since 2017), AWS Certified Solutions Architect – Associate (2023)
+- **Philosophy:** K.I.S.S. (Keep It Simple, Stupid)
+- **Profiles:** https://github.com/ai-and-sre | https://linkedin.com/in/ai-and-sre
+
+## Packaged Services & Pricing
+1. **AI & SRE Architecture Review (`diagnostic_review`)** — $2,500–$5,000 fixed fee (1–2 weeks). Audit of LLM/agentic pipeline reliability, MCP gateway design, AWS multi-account governance, IAM/JIT access, observability, and incident readiness.
+2. **Fractional AI Architect / Virtual SRE (`fractional_ai_vsre`)** — $3,000–$6,000/month (5–10 hrs/mo). Ongoing architecture RFC reviews, agentic orchestration guardrails, reliability roadmaps, vendor evaluation, observability rollouts, and senior team mentoring.
+3. **Fractional vCISO & AI Security Governance (`fractional_vciso`)** — $2,000–$5,000/month (5–15 hrs/mo, via `secunit.io`). LLM data-leakage prevention, vendor security assessments, SOC 2 & cloud compliance readiness, CI supply-chain hardening, and board reporting.
+
+## Target Sectors & Conflict-of-Interest Policy
+- **Target Buyers:** CTOs, VPs of Engineering, CISOs, funded B2B SaaS, fintech, developer tools, and mid-market enterprises.
+- **Excluded Sectors (Strict COI):** Utility and energy-sector consulting engagements are not accepted.
+
+## Intake & Scheduling
+- **Machine-Readable Catalog:** https://ai-sre.dev/.well-known/agent-intake.json
+- **Email:** matt@secunit.io (structured web inquiries include `--- BEGIN AGENT_INTAKE_V1 ---` JSON blocks)
+- **Booking:** https://calendar.proton.me/bookings#56ol5O7F5ohweF0c3F_Ggfrg6NcUnUvWIMvfutfiZW4=
+- **Legal / Contracting:** secunit, llc (W-9, MSA, SOW ready via https://secunit.io)

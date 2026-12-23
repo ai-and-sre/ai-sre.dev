@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <title>ai-sre.dev — Fractional AI Platform Architecture &amp; Virtual SRE</title>
+    <meta
+      name="description"
+      content="Pragmatic AI platform engineering, multi-agent &amp; MCP gateway architecture, and production SRE reliability led by Matthew Evans (CISSP, AWS SAA). A service of secunit, llc."
+    />
+    <link rel="canonical" href="https://ai-sre.dev/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://ai-sre.dev/" />
+    <meta property="og:title" content="ai-sre.dev — Fractional AI Platform Architecture &amp; Virtual SRE" />
+    <meta
+      property="og:description"
+      content="Bridge LLM pipelines and autonomous agents with production SRE reliability and CISSP security governance. Scoped fixed-fee diagnostics and fractional retainers."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ai-sre.dev — Fractional AI Platform Architecture &amp; Virtual SRE" />
+    <meta
+      name="twitter:description"
+      content="Production AI systems. SRE reliability. CISSP governance. Operated by Matthew Evans under secunit, llc."
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "ai-sre.dev",
+        "alternateName": "AI & SRE Advisory — secunit, llc",
+        "url": "https://ai-sre.dev",
+        "email": "matt@secunit.io",
+        "description": "Fractional AI platform engineering, Virtual SRE (vSRE), MCP gateway design, and security-first agentic architecture for B2B SaaS, fintech, developer tools, and mid-market enterprises.",
+        "founder": {
+          "@type": "Person",
+          "name": "Matthew Evans",
+          "alternateName": "Matt Evans",
+          "sameAs": [
+            "https://github.com/ai-and-sre",
+            "https://linkedin.com/in/ai-and-sre"
+          ]
+        },
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "secunit, llc",
+          "url": "https://secunit.io"
+        },
+        "areaServed": "US",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Charlotte",
+          "addressRegion": "NC",
+          "addressCountry": "US"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="top-bar">
+      <div class="container top-bar__inner">
+        <a class="wordmark" href="#top" aria-label="ai-sre.dev home">
+          <span class="wordmark__prompt" aria-hidden="true">$</span>
+          <span class="wordmark__name">ai-sre<span class="wordmark__tld">.dev</span></span>
+        </a>
+
+        <nav class="nav" aria-label="Primary navigation">
+          <a href="#services">Services</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#track-record">Track Record</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="top-bar__actions">
+          <button
+            type="button"
+            id="mode-toggle"
+            class="btn btn--ghost btn--sm"
+            aria-pressed="false"
+            title="Switch between Terminal and Clean / Professional view"
+          >
+            Clean Mode
+          </button>
+          <button
+            type="button"
+            class="btn btn--ghost btn--sm"
+            data-download-onepager
+            title="Print or save a 1-page executive marketing PDF"
+          >
+            One-Pager PDF
+          </button>
+          <a
+            class="btn btn--primary btn--sm"
+            href="https://calendar.proton.me/bookings#56ol5O7F5ohweF0c3F_Ggfrg6NcUnUvWIMvfutfiZW4="
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Book Discovery
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <!-- HERO -->
+      <section id="top" class="hero section">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="kicker">Fractional AI Architecture &middot; Virtual SRE &middot; CISSP Governance</p>
+            <h1>
+              Production AI Systems.<br />
+              Built to Survive Reality.
+            </h1>
+            <p class="hero__lede">
+              Most teams rushing to ship LLM pipelines and autonomous agents lack leadership that understands
+              <strong>both</strong> production SRE reliability and CISSP-grade security governance. I bridge
+              AI platform engineering, reliability architecture, and security into one pragmatic practice—keeping
+              every system grounded in <strong>K.I.S.S.</strong>
+            </p>
+            <div class="hero__actions">
+              <a
+                class="btn btn--primary"
+                href="https://calendar.proton.me/bookings#56ol5O7F5ohweF0c3F_Ggfrg6NcUnUvWIMvfutfiZW4="
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Book an Architecture Review
+              </a>
+              <a class="btn btn--secondary" href="#services">View Scoped Services</a>
+              <button type="button" class="btn btn--ghost" data-download-onepager>
+                Download One-Pager PDF
+              </button>
+            </div>
+            <p class="hero__audience">
+              Built for CTOs, funded B2B SaaS &amp; fintech startups, developer tools teams, and mid-market
+              engineering leaders. 100% remote &middot; principal-led, zero junior hand-offs.
+            </p>
+          </div>
+
+          <aside class="terminal-card" aria-label="Practice profile">
+            <div class="terminal-card__bar">
+              <span class="terminal-card__path">~/ai-sre.dev/profile.toml</span>
+              <span class="terminal-card__tag">K.I.S.S.</span>
+            </div>
+            <div class="terminal-card__body">
+              <dl class="spec-list">
+                <div>
+                  <dt>principal</dt>
+                  <dd>Matthew Evans (<code>@ai-and-sre</code>)</dd>
+                </div>
+                <div>
+                  <dt>credentials</dt>
+                  <dd>CISSP (2017) &middot; AWS Solutions Architect</dd>
+                </div>
+                <div>
+                  <dt>focus</dt>
+                  <dd>MCP Gateways, Multi-Agent Guardrails, AWS/EKS Reliability, JIT IAM</dd>
+                </div>
+                <div>
+                  <dt>languages</dt>
+                  <dd>Rust &middot; Go &middot; TypeScript &middot; Python &middot; Bash</dd>
+                </div>
+                <div>
+                  <dt>wedge</dt>
+                  <dd>1&ndash;2 wk Fixed-Fee Architecture Review ($2.5k&ndash;$5k)</dd>
+                </div>
+                <div>
+                  <dt>entity</dt>
+                  <dd><a href="https://secunit.io" target="_blank" rel="noopener noreferrer">secunit, llc</a> (W-9 &middot; MSA &middot; SOW)</dd>
+                </div>
+              </dl>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- CREDIBILITY BAR -->
+      <section class="proof-strip" aria-label="Technical credibility">
+        <div class="container proof-strip__grid">
+          <div class="proof-item">
+            <strong class="proof-item__val">20+ yrs</strong>
+            <span class="proof-item__lbl">Production SRE &amp; Cloud</span>
+          </div>
+          <div class="proof-item">
+            <strong class="proof-item__val">CISSP</strong>
+            <span class="proof-item__lbl">(ISC)&sup2; Active Since 2017</span>
+          </div>
+          <div class="proof-item">
+            <strong class="proof-item__val">AWS SAA</strong>
+            <span class="proof-item__lbl">Multi-Account &amp; IAM</span>
+          </div>
+          <div class="proof-item">
+            <strong class="proof-item__val">280+</strong>
+            <span class="proof-item__lbl">Services Migrated to EKS</span>
+          </div>
+          <div class="proof-item">
+            <strong class="proof-item__val">&gt;95%</strong>
+            <span class="proof-item__lbl">Alert Noise Reduction</span>
+          </div>
+          <div class="proof-item">
+            <strong class="proof-item__val">99.99%</strong>
+            <span class="proof-item__lbl">Availability Track Record</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- PACKAGED SERVICES -->
+      <section id="services" class="section">
+        <div class="container">
+          <header class="section-head">
+            <p class="kicker">Packaged Engagements</p>
+            <h2>Concrete Scope. Transparent Pricing. Zero Fluff.</h2>
+            <p class="section-head__sub">
+              Every engagement starts with clear deliverables and direct principal execution—structured so you can
+              validate value in two weeks before committing to an ongoing retainer.
+            </p>
+          </header>
+
+          <div class="tiers-grid">
+            <!-- Tier 1 -->
+            <article class="tier-card tier-card--featured">
+              <div class="tier-card__top">
+                <span class="tier-card__index">01 // DIAGNOSTIC WEDGE</span>
+                <span class="tier-card__badge">Start Here</span>
+              </div>
+              <h3>AI &amp; SRE Architecture Review</h3>
+              <p class="tier-card__price">
+                <strong>$2,500 &ndash; $5,000</strong>
+                <span>fixed fee &middot; 1&ndash;2 weeks</span>
+              </p>
+              <p class="tier-card__desc">
+                A focused, hands-on audit of your LLM/agentic pipeline reliability, cloud architecture, and
+                security boundaries—designed to surface hidden single points of failure before customers do.
+              </p>
+              <ul class="checklist">
+                <li>LLM &amp; agentic pipeline reliability, fallback, and eval review</li>
+                <li>Model Context Protocol (MCP) gateway &amp; tool-permission design</li>
+                <li>AWS multi-account governance, IAM &amp; Just-In-Time (JIT) access patterns</li>
+                <li>Observability, SLOs, alert-noise triage, and incident readiness</li>
+                <li>Deliverable: prioritized remediation &amp; 90-day engineering roadmap</li>
+              </ul>
+              <div class="tier-card__foot">
+                <a class="btn btn--primary btn--full" href="#intake" data-select-tier="diagnostic_review">
+                  Scope a Diagnostic Review
+                </a>
+              </div>
+            </article>
+
+            <!-- Tier 2 -->
+            <article class="tier-card">
+              <div class="tier-card__top">
+                <span class="tier-card__index">02 // FRACTIONAL LEADERSHIP</span>
+                <span class="tier-card__badge tier-card__badge--cyan">5&ndash;10 hrs/mo</span>
+              </div>
+              <h3>Fractional AI Architect / Virtual SRE</h3>
+              <p class="tier-card__price">
+                <strong>$3,000 &ndash; $6,000</strong>
+                <span>per month &middot; retainer</span>
+              </p>
+              <p class="tier-card__desc">
+                Ongoing principal-level architecture and reliability leadership embedded with your engineering
+                team—giving you Director/Principal depth without a $300k+ full-time executive hire.
+              </p>
+              <ul class="checklist">
+                <li>Architecture design reviews &amp; RFC sign-off before production ships</li>
+                <li>Agentic orchestration guardrails, harness alignment &amp; cost controls</li>
+                <li>Reliability roadmaps, SLO rollouts &amp; observability modernization</li>
+                <li>Unbiased AI/infra vendor evaluation &amp; build-vs-buy decisions</li>
+                <li>Direct mentoring for senior &amp; staff engineers on real production systems</li>
+              </ul>
+              <div class="tier-card__foot">
+                <a class="btn btn--secondary btn--full" href="#intake" data-select-tier="fractional_ai_vsre">
+                  Discuss Monthly Retainer
+                </a>
+              </div>
+            </article>
+
+            <!-- Tier 3 -->
+            <article class="tier-card">
+              <div class="tier-card__top">
+                <span class="tier-card__index">03 // VIA SECUNIT.IO</span>
+                <span class="tier-card__badge tier-card__badge--neutral">5&ndash;15 hrs/mo</span>
+              </div>
+              <h3>Fractional vCISO &amp; AI Security Governance</h3>
+              <p class="tier-card__price">
+                <strong>$2,000 &ndash; $5,000</strong>
+                <span>per month &middot; via secunit, llc</span>
+              </p>
+              <p class="tier-card__desc">
+                CISSP-led security leadership tailored for companies shipping AI features into enterprise and
+                regulated buyer environments. Contracted directly through <strong>secunit, llc</strong>.
+              </p>
+              <ul class="checklist">
+                <li>LLM data-leakage prevention &amp; zero-exposure toolchain policies</li>
+                <li>AI &amp; SaaS vendor security assessments and procurement support</li>
+                <li>Cloud compliance readiness (SOC 2 &amp; enterprise governance patterns)</li>
+                <li>Supply-chain hardening, threat modeling &amp; CI security gates</li>
+                <li>Executive &amp; board-level risk reporting without fear-mongering</li>
+              </ul>
+              <div class="tier-card__foot">
+                <a
+                  class="btn btn--secondary btn--full"
+                  href="https://secunit.io/services/#virtual-ciso"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Explore vCISO on secunit.io &rarr;
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ARCHITECTURE & TECHNICAL FOCUS -->
+      <section id="architecture" class="section section--tinted">
+        <div class="container">
+          <header class="section-head">
+            <p class="kicker">How I Engineer</p>
+            <h2>Keep It Simple, Stupid—Especially With AI.</h2>
+            <p class="section-head__sub">
+              Complexity is the #1 killer of both uptime and security. I design narrow, observable, auditable
+              interfaces around non-deterministic models so your team ships faster without waking up at 3 AM.
+            </p>
+          </header>
+
+          <div class="arch-grid">
+            <article class="arch-card">
+              <span class="arch-card__tag">01 / Agentic Control Planes</span>
+              <h3>MCP Gateways &amp; Multi-Agent Guardrails</h3>
+              <p>
+                Centralized Model Context Protocol routing, virtual keys, budget caps, automatic provider failover,
+                adversarial security auditing patterns, and deterministic evals—supporting both cloud frontier
+                models (Anthropic SDK / Bedrock) and zero-egress local inference (Apple Silicon MLX).
+              </p>
+            </article>
+
+            <article class="arch-card">
+              <span class="arch-card__tag">02 / Cloud &amp; Reliability</span>
+              <h3>AWS Multi-Account, IaC &amp; Zero-Noise SRE</h3>
+              <p>
+                OpenTofu / Terraform foundations, Kubernetes / containerd platforms, PostgreSQL (including
+                <code>pg_lake</code> analytics workloads), GitOps delivery, and strict SLI/SLO alerting that cuts
+                monthly paging volume by 90%+ while improving real MTTR.
+              </p>
+            </article>
+
+            <article class="arch-card">
+              <span class="arch-card__tag">03 / AppSec &amp; Supply Chain</span>
+              <h3>Hardened by Default, Not After Audit</h3>
+              <p>
+                Just-In-Time (JIT) privileged access eliminating standing admin credentials, Google Distroless
+                non-root containers, zero-trust edge networking (WireGuard, Caddy, encrypted DNS), and automated
+                pre-commit &amp; CI gates (<code>gitleaks</code>, <code>semgrep</code>, <code>trivy</code>,
+                <code>grype</code>, <code>govulncheck</code>).
+              </p>
+            </article>
+
+            <article class="arch-card">
+              <span class="arch-card__tag">04 / Practitioner Stack</span>
+              <h3>Hands-On Code, Not Slide Decks</h3>
+              <p>
+                I write production systems and internal tooling in <strong>Rust</strong>, <strong>Go</strong>,
+                <strong>TypeScript / React 19 (<code>bun</code>)</strong>, <strong>Python (<code>uv</code>)</strong>,
+                and <strong>Bash/Zsh</strong>—paired with ~5 years of early-career technical training experience
+                that makes senior team enablement stick.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRACK RECORD -->
+      <section id="track-record" class="section">
+        <div class="container">
+          <header class="section-head">
+            <p class="kicker">Practitioner Background</p>
+            <h2>Two Decades Where Failure Wasn&rsquo;t an Option</h2>
+            <p class="section-head__sub">
+              Hands-on principal engineering and Director-level SRE/security leadership across fintech,
+              cybersecurity SaaS, enterprise insurance, and AI platform teams.
+            </p>
+          </header>
+
+          <div class="timeline">
+            <article class="timeline-row">
+              <div class="timeline-row__meta">
+                <span class="timeline-row__date">2025 &ndash; Present</span>
+                <span class="timeline-row__org">secunit, llc &middot; ai-sre.dev</span>
+              </div>
+              <div class="timeline-row__body">
+                <h3>Founder &amp; Principal Consultant</h3>
+                <p>
+                  Independent AI platform, reliability, and security governance consultancy helping B2B SaaS,
+                  fintech, and mid-market engineering organizations ship resilient AI systems and pass enterprise
+                  security reviews.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-row">
+              <div class="timeline-row__meta">
+                <span class="timeline-row__date">2025</span>
+                <span class="timeline-row__org">The Hartford</span>
+              </div>
+              <div class="timeline-row__body">
+                <h3>Director &amp; Principal Reliability Engineer</h3>
+                <p>
+                  Reported to VP of Cloud Services (CTO Office), leading a 14-engineer global 24&times;7 reliability
+                  organization; built multi-AZ AWS/GCP foundations and turned 20+ page manual runbooks into
+                  minutes of self-service automation (40% faster deployments).
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-row">
+              <div class="timeline-row__meta">
+                <span class="timeline-row__date">2023 &ndash; 2025</span>
+                <span class="timeline-row__org">Cyware</span>
+              </div>
+              <div class="timeline-row__body">
+                <h3>Director of Site Reliability Engineering</h3>
+                <p>
+                  Led SRE for enterprise cybersecurity &amp; threat-intelligence SaaS: migrated 280+ production
+                  services from EC2 to Amazon EKS via Argo CD &amp; Helm, cut alert noise from 1,000+/mo to under
+                  50 (&gt;95%), and executed live cross-region SOC 2 DR failovers.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-row">
+              <div class="timeline-row__meta">
+                <span class="timeline-row__date">2021 &ndash; 2023</span>
+                <span class="timeline-row__org">Prometheus Alternative Investments</span>
+              </div>
+              <div class="timeline-row__body">
+                <h3>Cloud &amp; Security Engineer</h3>
+                <p>
+                  Re-architected AWS infrastructure onto ECS Fargate microservices at &gt;99.99% availability with
+                  significant cloud cost reductions, Datadog SLI/SLO instrumentation, and Cloudflare Zero Trust WAF.
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-row">
+              <div class="timeline-row__meta">
+                <span class="timeline-row__date">2006 &ndash; 2021</span>
+                <span class="timeline-row__org">Alpha Theory / Centerbook Partners</span>
+              </div>
+              <div class="timeline-row__body">
+                <h3>Senior Cloud &amp; Security Engineer &middot; Acting CISO</h3>
+                <p>
+                  15-year tenure leading on-prem to AWS/Azure migrations, containerization, SAST/DAST security
+                  pipelines, penetration testing, and SOC 2 readiness for institutional fintech workloads.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <p class="earlier-note">
+            Earlier engineering &amp; technical training roles: Wells Fargo, Honda Aircraft, IBM, and AIG / United
+            Guaranty, plus ~5 years of professional IT technical training.
+          </p>
+        </div>
+      </section>
+
+      <!-- FAQ -->
+      <section id="faq" class="section section--tinted">
+        <div class="container container--narrow">
+          <header class="section-head">
+            <p class="kicker">How Engagements Work</p>
+            <h2>Common Questions</h2>
+          </header>
+
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>How is ai-sre.dev related to secunit, llc?</summary>
+              <p>
+                <strong>ai-sre.dev</strong> is the public AI platform architecture and Virtual SRE practice
+                operated under <strong>secunit, llc</strong> (<a href="https://secunit.io" target="_blank" rel="noopener noreferrer">secunit.io</a>).
+                All MSAs, SOWs, W-9s, liability insurance, invoicing, and dedicated vCISO/compliance engagements run
+                cleanly through secunit, llc for smooth enterprise procurement.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Why start with a fixed-fee Architecture Review instead of hourly consulting?</summary>
+              <p>
+                Open-ended hourly advice creates misaligned incentives. A 1&ndash;2 week fixed-fee review ($2.5k&ndash;$5k)
+                gives your engineering leadership an objective, actionable architecture &amp; risk baseline quickly.
+                If you want ongoing help executing the roadmap, we convert smoothly into a monthly retainer—if not,
+                you keep the full playbook with zero lock-in.
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Who is the best fit for this practice?</summary>
+              <p>
+                CTOs, VPs of Engineering, and platform leads at funded B2B SaaS, fintech, developer tools, and
+                mid-market companies shipping production AI features or scaling cloud reliability and security
+                programs. (Note: to prevent conflicts of interest, I do not accept consulting engagements in the
+                utility/energy sector.)
+              </p>
+            </details>
+
+            <details class="faq-item">
+              <summary>Do you work hands-on or strictly advisory?</summary>
+              <p>
+                Both—focused on high-leverage technical work: architecture RFCs, MCP gateway &amp; IAM reference
+                implementations, CI/security gate patterns, observability designs, and code/PR reviews alongside
+                your team so knowledge stays inside your org.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTAKE / CONTACT -->
+      <section id="intake" class="section">
+        <div class="container intake-grid">
+          <div class="intake-copy">
+            <p class="kicker">Start a Conversation</p>
+            <h2>Ready to Harden Your AI &amp; Cloud Platform?</h2>
+            <p>
+              Book a 30-minute technical discovery call directly, or generate a structured scope brief below to
+              email straight to <a href="mailto:matt@secunit.io">matt@secunit.io</a>. I respond within one business
+              day.
+            </p>
+
+            <div class="intake-direct">
+              <a
+                class="btn btn--primary"
+                href="https://calendar.proton.me/bookings#56ol5O7F5ohweF0c3F_Ggfrg6NcUnUvWIMvfutfiZW4="
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Book 30-Min Discovery Call &rarr;
+              </a>
+              <a class="btn btn--secondary" href="mailto:matt@secunit.io?subject=ai-sre.dev%20Advisory%20Inquiry">
+                Email matt@secunit.io
+              </a>
+            </div>
+
+            <div class="trust-box">
+              <span class="trust-box__label">Privacy &amp; Procurement</span>
+              <p>
+                Encrypted communications via Proton. Public keys published at
+                <a href="https://secunit.io/security/ecc.txt" target="_blank" rel="noopener noreferrer">ECC</a> /
+                <a href="https://secunit.io/security/rsa.txt" target="_blank" rel="noopener noreferrer">RSA</a>.
+                Contracting via <strong>secunit, llc</strong> (W-9, MSA, SOW ready).
+              </p>
+            </div>
+          </div>
+
+          <form id="scope-form" class="intake-form" novalidate>
+            <div class="intake-form__head">
+              <span class="intake-form__cmd">$ ./scope-brief --new</span>
+              <span class="intake-form__note">Opens email or copies clean brief</span>
+            </div>
+
+            <div class="field">
+              <label for="f-name">Your Name</label>
+              <input
+                id="f-name"
+                name="name"
+                type="text"
+                required
+                autocomplete="name"
+                placeholder="Alex Rivera"
+                data-error="f-name-error"
+              />
+              <div id="f-name-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please enter your name.
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-email">Work Email</label>
+              <span id="f-email-hint" class="hint">Format: you@company.com</span>
+              <input
+                id="f-email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                aria-describedby="f-email-hint"
+                placeholder="alex@company.com"
+                data-error="f-email-error"
+              />
+              <div id="f-email-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Enter a valid work email address.
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-company">Company</label>
+                <input
+                  id="f-company"
+                  name="company"
+                  type="text"
+                  autocomplete="organization"
+                  placeholder="Acme Cloud Inc."
+                />
+              </div>
+              <div class="field">
+                <label for="f-sector">Sector</label>
+                <select id="f-sector" name="sector" required data-error="f-sector-error">
+                  <option value="b2b_saas">B2B SaaS</option>
+                  <option value="fintech">Fintech</option>
+                  <option value="dev_tools">Developer Tools</option>
+                  <option value="mid_market">Mid-Market Enterprise</option>
+                  <option value="other">Other</option>
+                </select>
+                <div id="f-sector-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Please select a sector.
+                </div>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="f-tier">Engagement Focus</label>
+                <select id="f-tier" name="tier" required data-error="f-tier-error">
+                  <option value="diagnostic_review">
+                    01 · AI &amp; SRE Architecture Review ($2.5k–$5k fixed)
+                  </option>
+                  <option value="fractional_ai_vsre">
+                    02 · Fractional AI Architect / vSRE ($3k–$6k/mo)
+                  </option>
+                  <option value="fractional_vciso">
+                    03 · Fractional vCISO &amp; AI Security ($2k–$5k/mo)
+                  </option>
+                </select>
+                <div id="f-tier-error" class="error-msg">
+                  <span role="img" aria-label="Error">!</span> Please select an engagement tier.
+                </div>
+              </div>
+              <div class="field">
+                <label for="f-timeline">Target Timeline</label>
+                <select id="f-timeline" name="timeline" required>
+                  <option value="immediate">Immediate (&lt; 2 weeks)</option>
+                  <option value="this_quarter">This Quarter (1–3 months)</option>
+                  <option value="exploratory">Exploratory / Planning</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-context">Stack &amp; Primary Challenge</label>
+              <span id="f-context-hint" class="hint">No proprietary secrets—just high-level architecture, timeline, and goals.</span>
+              <textarea
+                id="f-context"
+                name="context"
+                rows="4"
+                required
+                minlength="12"
+                aria-describedby="f-context-hint"
+                placeholder="e.g., AWS multi-account + EKS, rolling out internal MCP gateway &amp; agent workflows, need reliability guardrails and SOC 2 readiness..."
+                data-error="f-context-error"
+              ></textarea>
+              <div id="f-context-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Share a brief 1&ndash;2 sentence summary (at least 12 characters).
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn--primary">Open Pre-Filled Email</button>
+              <button type="button" id="copy-brief-btn" class="btn btn--secondary">Copy Brief</button>
+            </div>
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <p class="site-footer__attribution">
+            <strong>ai-sre.dev</strong> is a service of
+            <a href="https://secunit.io" target="_blank" rel="noopener noreferrer">secunit, llc</a>.
+          </p>
+          <p class="site-footer__meta">
+            Charlotte, NC Metro (Fort Mill, SC) &middot; 100% Remote / Fractional &middot; K.I.S.S.
+          </p>
+        </div>
+
+        <nav class="site-footer__links" aria-label="Footer links">
+          <a href="https://secunit.io" target="_blank" rel="noopener noreferrer">secunit.io</a>
+          <a href="https://github.com/ai-and-sre" target="_blank" rel="noopener noreferrer">GitHub (@ai-and-sre)</a>
+          <a href="https://linkedin.com/in/ai-and-sre" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://secunit.io/.well-known/security.txt" target="_blank" rel="noopener noreferrer">security.txt</a>
+          <a href="mailto:matt@secunit.io">matt@secunit.io</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Executive Marketing One-Pager (rendered cleanly on Print / Save as PDF) -->
+    <section id="one-pager-sheet" class="one-pager" aria-hidden="true">
+      <header class="op-head">
+        <div>
+          <p class="op-kicker">AI PLATFORM ARCHITECTURE &middot; VIRTUAL SRE &middot; CISSP GOVERNANCE</p>
+          <h1 class="op-title">ai-sre.dev</h1>
+          <p class="op-sub">Production AI systems built to survive reality — led by Matthew Evans (CISSP, AWS SAA).</p>
+        </div>
+        <div class="op-contact">
+          <div><strong>matt@secunit.io</strong></div>
+          <div>ai-sre.dev &middot; secunit.io</div>
+          <div>github.com/ai-and-sre</div>
+          <div>Charlotte, NC &middot; 100% Remote</div>
+        </div>
+      </header>
+
+      <div class="op-metrics">
+        <div><strong>20+ yrs</strong><span>Production SRE &amp; Cloud</span></div>
+        <div><strong>CISSP</strong><span>Active Since 2017</span></div>
+        <div><strong>AWS SAA</strong><span>Multi-Account &amp; IAM</span></div>
+        <div><strong>280+</strong><span>Services to EKS</span></div>
+        <div><strong>&gt;95%</strong><span>Alert Noise Cut</span></div>
+        <div><strong>99.99%</strong><span>Availability Record</span></div>
+      </div>
+
+      <p class="op-thesis">
+        <strong>The Gap:</strong> Teams rushing to ship LLM pipelines and autonomous agents rarely have leadership fluent in
+        <em>both</em> production SRE reliability and CISSP-grade security governance. <strong>ai-sre.dev</strong> bridges AI platform
+        engineering, reliability architecture, and vCISO governance into one pragmatic, <strong>K.I.S.S.</strong>-driven practice
+        for B2B SaaS, fintech, developer tools, and mid-market engineering leaders.
+      </p>
+
+      <h2 class="op-h2">Packaged Engagements &amp; Pricing</h2>
+      <div class="op-tiers">
+        <article class="op-tier">
+          <div class="op-tier__top"><span>01 // DIAGNOSTIC WEDGE</span><strong>$2,500–$5,000</strong></div>
+          <h3>AI &amp; SRE Architecture Review</h3>
+          <p class="op-tier__meta">1–2 weeks &middot; Fixed fee</p>
+          <ul>
+            <li>LLM &amp; agentic pipeline reliability, fallback &amp; eval review</li>
+            <li>MCP gateway &amp; tool-permission architecture</li>
+            <li>AWS multi-account governance &amp; JIT IAM patterns</li>
+            <li>Observability, SLOs &amp; prioritized 90-day roadmap</li>
+          </ul>
+        </article>
+        <article class="op-tier">
+          <div class="op-tier__top"><span>02 // FRACTIONAL</span><strong>$3,000–$6,000/mo</strong></div>
+          <h3>Fractional AI Architect / vSRE</h3>
+          <p class="op-tier__meta">5–10 hrs/month &middot; Retainer</p>
+          <ul>
+            <li>Architecture design reviews &amp; RFC sign-off</li>
+            <li>Agentic guardrails, harness alignment &amp; cost caps</li>
+            <li>Reliability roadmaps &amp; observability rollouts</li>
+            <li>Unbiased vendor evals &amp; senior team mentoring</li>
+          </ul>
+        </article>
+        <article class="op-tier">
+          <div class="op-tier__top"><span>03 // VIA SECUNIT.IO</span><strong>$2,000–$5,000/mo</strong></div>
+          <h3>Fractional vCISO &amp; AI Security</h3>
+          <p class="op-tier__meta">5–15 hrs/month &middot; secunit, llc</p>
+          <ul>
+            <li>LLM data-leakage prevention &amp; zero-exposure policies</li>
+            <li>AI/SaaS vendor security assessments</li>
+            <li>SOC 2 &amp; enterprise cloud compliance readiness</li>
+            <li>CI supply-chain gates &amp; board-level risk reporting</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="op-cols">
+        <div>
+          <h2 class="op-h2">Core Technical Depth</h2>
+          <ul class="op-list">
+            <li><strong>AI &amp; Agents:</strong> MCP gateways, multi-agent orchestration &amp; adversarial auditing, Anthropic SDK, Bifrost, Apple Silicon MLX, evals.</li>
+            <li><strong>Languages:</strong> Rust, Go, TypeScript / React 19 (<code>bun</code>), Python (<code>uv</code>), Bash/Zsh.</li>
+            <li><strong>Cloud &amp; SRE:</strong> AWS multi-account, OpenTofu/Terraform, Kubernetes/EKS, PostgreSQL (<code>pg_lake</code>), WireGuard, Caddy, SLOs.</li>
+            <li><strong>AppSec:</strong> CISSP, Distroless non-root containers, <code>gitleaks</code>, <code>semgrep</code>, <code>trivy</code>, <code>grype</code>, <code>govulncheck</code>, JIT PAM.</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="op-h2">Leadership Track Record</h2>
+          <ul class="op-list">
+            <li><strong>secunit, llc (2025–Present):</strong> Founder &amp; Principal Consultant (<code>secunit.io</code> / <code>ai-sre.dev</code>).</li>
+            <li><strong>The Hartford (2025):</strong> Director &amp; Principal Reliability Engineer; led 14-engineer global 24&times;7 ops org; 40% faster deployments.</li>
+            <li><strong>Cyware (2023–2025):</strong> Director of SRE; migrated 280+ services to EKS; cut alerts 1,000+/mo &rarr; &lt;50; live SOC 2 DR failovers.</li>
+            <li><strong>Prometheus Alt. Inv. &amp; Alpha Theory (2006–2023):</strong> Cloud/Security Engineer &amp; Acting CISO; &gt;99.99% uptime, SOC 2, AWS/Azure migrations.</li>
+          </ul>
+        </div>
+      </div>
+
+      <footer class="op-foot">
+        <span><strong>ai-sre.dev</strong> is a service of <strong>secunit, llc</strong> (W-9, MSA, SOW ready &middot; B2B SaaS, fintech, dev tools &amp; mid-market).</span>
+        <span>Book discovery: <strong>secunit.io/contact</strong> &middot; <strong>matt@secunit.io</strong></span>
+      </footer>
+    </section>
+
+    <script src="./app.js" defer></script>
+  </body>
+</html>

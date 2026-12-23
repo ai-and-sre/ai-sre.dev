@@ -1,0 +1,56 @@
+{
+  "schema": "ai-sre.dev/agent-intake-catalog/v1",
+  "updated_at": "2026-12-23",
+  "brand": {
+    "name": "ai-sre.dev",
+    "legal_entity": "secunit, llc",
+    "parent_url": "https://secunit.io",
+    "principal": "Matthew Evans",
+    "handle": "ai-and-sre",
+    "location": "Charlotte, NC Metro (100% Remote)",
+    "credentials": ["CISSP (since 2017)", "AWS Certified Solutions Architect - Associate (2023)"]
+  },
+  "channels": {
+    "email": "matt@secunit.io",
+    "booking_url": "https://calendar.proton.me/bookings#56ol5O7F5ohweF0c3F_Ggfrg6NcUnUvWIMvfutfiZW4=",
+    "intake_email_subject_prefix": "[AI-SRE-INTAKE]",
+    "intake_payload_markers": [
+      "--- BEGIN AGENT_INTAKE_V1 ---",
+      "--- END AGENT_INTAKE_V1 ---"
+    ]
+  },
+  "targeting": {
+    "ideal_sectors": ["b2b_saas", "fintech", "dev_tools", "mid_market"],
+    "coi_excluded_sectors": ["utility", "energy"],
+    "coi_policy_note": "Decline utility/energy-sector consulting inquiries politely due to active conflict-of-interest boundaries."
+  },
+  "services": [
+    {
+      "tier_code": "diagnostic_review",
+      "name": "AI & SRE Architecture Review",
+      "billing_model": "fixed_fee",
+      "duration": "1-2 weeks",
+      "fee_band_usd": [2500, 5000],
+      "entity_route": "ai-sre.dev",
+      "recommended_as_entry_point": true
+    },
+    {
+      "tier_code": "fractional_ai_vsre",
+      "name": "Fractional AI Architect / Virtual SRE",
+      "billing_model": "monthly_retainer",
+      "hours_per_month": [5, 10],
+      "fee_band_usd": [3000, 6000],
+      "entity_route": "ai-sre.dev",
+      "recommended_as_entry_point": false
+    },
+    {
+      "tier_code": "fractional_vciso",
+      "name": "Fractional vCISO & AI Security Governance",
+      "billing_model": "monthly_retainer",
+      "hours_per_month": [5, 15],
+      "fee_band_usd": [2000, 5000],
+      "entity_route": "secunit.io",
+      "recommended_as_entry_point": false
+    }
+  ]
+}
